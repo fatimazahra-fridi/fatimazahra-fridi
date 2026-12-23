@@ -1,25 +1,19 @@
-# Hi, I'm Fatima Zahra 👋
+# Bonjour, je suis Fatima Zahra 👋
 
-🎓 I'm a Master's student in **Data Science & Information Systems** at SUP MTI, Morocco.
+🎓 Étudiante en Master 2 **Systèmes d'Information et Data Science** à SUP MTI, Maroc.
 
-I'm passionate about **Data Science, Data Engineering, and Artificial Intelligence**. I enjoy working with data and building practical solutions.
+Passionnée par la **Data Science, le Data Engineering et l'Intelligence Artificielle**, j'aime apprendre et développer des solutions basées sur les données.
 
-### 🔭 Currently working on
-- Machine Learning and predictive modeling.
-- Data Warehousing and ETL pipelines.
-- Exploring AI and data engineering technologies.
+### 🔭 Actuellement
+J'explore le Machine Learning, les pipelines ETL et les technologies Data.
 
-### 🛠️ Tools & Technologies
-- **Languages:** Python, SQL, PHP, C#
-- **Data Science:** Pandas, NumPy, Scikit-learn, XGBoost
-- **Databases:** SQL Server, MySQL, Oracle
-- **Tools:** Git, GitHub, Power BI, Linux
-- **Big Data:** Hadoop, Kafka
+### 🛠️ Technologies
+Python · SQL · Pandas · NumPy · Scikit-learn · XGBoost · SQL Server · MySQL · Power BI · Git
 
-### 📫 Reach me
+### 📫 Contact
 - [LinkedIn](https://www.linkedin.com/in/fatima-zahra-fridi/)
 - [Email](mailto:fatimaz.fridi@gmail.com)
 
 ---
 
-✨ Always learning, exploring, and building.
+*Apprendre, construire et progresser.* ✨
