@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Fatima Zahra 👋
 
-<!--
-**fatimazahra-fridi/fatimazahra-fridi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I'm a Master's student in **Data Science & Information Systems** at SUP MTI, Morocco.
 
-Here are some ideas to get you started:
+I'm passionate about **Data Science, Data Engineering, and Artificial Intelligence**. I enjoy working with data and building practical solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 Currently working on
+- Machine Learning and predictive modeling.
+- Data Warehousing and ETL pipelines.
+- Exploring AI and data engineering technologies.
+
+### 🛠️ Tools & Technologies
+- **Languages:** Python, SQL, PHP, C#
+- **Data Science:** Pandas, NumPy, Scikit-learn, XGBoost
+- **Databases:** SQL Server, MySQL, Oracle
+- **Tools:** Git, GitHub, Power BI, Linux
+- **Big Data:** Hadoop, Kafka
+
+### 📫 Reach me
+- [LinkedIn](https://www.linkedin.com/in/fatima-zahra-fridi/)
+- [Email](mailto:fatimaz.fridi@gmail.com)
+
+---
+
+✨ Always learning, exploring, and building.
